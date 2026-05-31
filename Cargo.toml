@@ -1,0 +1,9 @@
+[package]
+name = "PDA-CPI"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+solana-program = "1.14.0"
+borsh = "1.6.1"
+borsh-derive = "1.6.1"
